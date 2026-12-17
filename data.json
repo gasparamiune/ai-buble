@@ -2,7 +2,7 @@
   "meta": {
     "title": "AI BUBBLE — Live Trigger Monitor",
     "baselineDate": "2026-06-08",
-    "lastUpdated": "2026-12-16T10:03:59.864Z",
+    "lastUpdated": "2026-12-17T02:59:46.850Z",
     "lastDeepCheck": "2026-06-08 (initial 57-agent baseline)"
   },
   "status": {
@@ -228,97 +228,97 @@
       "name": "NVIDIA",
       "sym": "NVDA",
       "tag": "core",
-      "price": 119.22,
-      "change": -3.56,
-      "date": "2026-12-15"
+      "price": 123.28,
+      "change": 3.41,
+      "date": "2026-12-16"
     },
     {
       "name": "Microsoft",
       "sym": "MSFT",
       "tag": "core",
-      "price": 422.28,
-      "change": -1.38,
-      "date": "2026-12-15"
+      "price": 422.29,
+      "change": 0,
+      "date": "2026-12-16"
     },
     {
       "name": "Alphabet",
       "sym": "GOOGL",
       "tag": "core",
-      "price": 262.57,
-      "change": -1.51,
-      "date": "2026-12-15"
+      "price": 266,
+      "change": 1.31,
+      "date": "2026-12-16"
     },
     {
       "name": "Amazon",
       "sym": "AMZN",
       "tag": "core",
-      "price": 250.87,
-      "change": -0.95,
-      "date": "2026-12-15"
+      "price": 250.29,
+      "change": -0.23,
+      "date": "2026-12-16"
     },
     {
       "name": "Meta",
       "sym": "META",
       "tag": "core",
-      "price": 657.72,
-      "change": -0.22,
-      "date": "2026-12-15"
+      "price": 677.91,
+      "change": 3.07,
+      "date": "2026-12-16"
     },
     {
       "name": "CoreWeave",
       "sym": "CRWV",
       "tag": "periphery",
-      "price": 41.24,
-      "change": 4.27,
-      "date": "2026-12-15"
+      "price": 47.16,
+      "change": 14.35,
+      "date": "2026-12-16"
     },
     {
       "name": "Astera Labs",
       "sym": "ALAB",
       "tag": "periphery",
-      "price": 187.8,
-      "change": 1.88,
-      "date": "2026-12-15"
+      "price": 207.41,
+      "change": 10.44,
+      "date": "2026-12-16"
     },
     {
       "name": "ARM",
       "sym": "ARM",
       "tag": "periphery",
-      "price": 156.44,
-      "change": 2.99,
-      "date": "2026-12-15"
+      "price": 170.79,
+      "change": 9.17,
+      "date": "2026-12-16"
     },
     {
       "name": "Tesla",
       "sym": "TSLA",
       "tag": "periphery",
-      "price": 366.18,
-      "change": 1,
-      "date": "2026-12-15"
+      "price": 363.56,
+      "change": -0.72,
+      "date": "2026-12-16"
     },
     {
       "name": "Lumentum",
       "sym": "LITE",
       "tag": "periphery",
-      "price": 585.28,
-      "change": 1.78,
-      "date": "2026-12-15"
+      "price": 630.44,
+      "change": 7.72,
+      "date": "2026-12-16"
     },
     {
       "name": "Bloom Energy",
       "sym": "BE",
       "tag": "periphery",
-      "price": 178.16,
-      "change": 0.85,
-      "date": "2026-12-15"
+      "price": 192.02,
+      "change": 7.78,
+      "date": "2026-12-16"
     },
     {
       "name": "Palantir",
       "sym": "PLTR",
       "tag": "periphery",
-      "price": 177.96,
-      "change": 1.18,
-      "date": "2026-12-15"
+      "price": 182.96,
+      "change": 2.81,
+      "date": "2026-12-16"
     }
   ],
   "headlines": [],
